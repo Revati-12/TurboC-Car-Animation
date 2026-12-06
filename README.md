@@ -32,3 +32,7 @@ The animation demonstrates basic computer graphics concepts by drawing and anima
 ## Author
 
 Revati Kale
+
+## Output
+
+![Car Animation Output](output.png)
